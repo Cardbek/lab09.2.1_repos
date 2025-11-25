@@ -1,0 +1,7 @@
+﻿  lab9.2.1.cpp
+D:\Coding\Student\lab_9.2.1\lab_9.2.1\lab9.2.1.cpp(3,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      D:\Coding\Student\lab_9.2.1\lab_9.2.1\lab9.2.1.cpp(3,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+D:\Coding\Student\lab_9.2.1\lab_9.2.1\lab9.2.1.cpp(20,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  lab_9.2.1.vcxproj -> D:\Coding\Student\lab_9.2.1\x64\Debug\lab_9.2.1.exe
